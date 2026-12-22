@@ -2,83 +2,219 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="TelaGuia BR ajuda você a descobrir filmes e séries e encontrar onde assistir em plataformas oficiais.">
-  <meta name="theme-color" content="#0f1014">
-  <title>TelaGuia BR — Descubra. Assista. Aproveite.</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Heitor Caetano da Silva — Firecode. Desenvolvedor independente, criador de projetos e explorador de tecnologia.">
+  <meta property="og:title" content="Firecode — The Digital Journey">
+  <meta property="og:description" content="Transformando curiosidade em tecnologia. Conheça a jornada e os projetos de Firecode.">
+  <meta property="og:type" content="website">
+  <title>Firecode — The Digital Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root{color-scheme:dark;--bg:#0f1014;--panel:#191a23;--muted:#b5b5c2;--purple:#8b35f5;--purple2:#6237f5}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#fff;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-    header{position:sticky;top:0;z-index:5;background:#101117ed;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
-    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:12px;font-size:23px;font-weight:850;letter-spacing:-.8px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#a22bff,#5c39ee);display:grid;place-items:center;font-size:22px}
-    .brand span:last-child{color:#ad65ff}.links{display:flex;gap:26px;color:#d4d1dc;font-size:14px}.links a:hover{color:#c58aff}
-    .hero{padding:92px 0 86px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 25%,#51217a70,transparent 35%),radial-gradient(ellipse at 20% 100%,#32205d70,transparent 45%),linear-gradient(120deg,#171522,#101117 65%)}
-    .hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid #ffffff12;border-radius:50%;right:8%;top:10%;box-shadow:0 0 0 45px #ffffff06,0 0 0 90px #ffffff04}
-    .hero-inner{position:relative;z-index:1;max-width:760px}.eyebrow{color:#c18aff;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:800}
-    h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-3px;margin:18px 0}.gradient{background:linear-gradient(90deg,#fff,#c18aff);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .lead{font-size:18px;color:#d0ced8;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:12px;font-weight:750;border:1px solid #ffffff25}.primary{background:linear-gradient(120deg,var(--purple),var(--purple2));border:0}.secondary{background:#ffffff0b}
-    section{padding:62px 0}.section-title{font-size:28px;letter-spacing:-.8px;margin:0 0 12px}.muted{color:var(--muted)}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}.card{background:var(--panel);border:1px solid #ffffff12;border-radius:18px;padding:23px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#9b59ef88}
-    .icon{width:44px;height:44px;border-radius:13px;background:#8b35f52b;color:#d4a9ff;display:grid;place-items:center;font-size:21px;margin-bottom:15px}
-    .card h3{margin:0 0 7px}.card p{margin:0;color:var(--muted);font-size:14px}
-    .services{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.service{padding:12px 17px;border-radius:12px;background:#1b1c27;border:1px solid #ffffff12;color:#e7d9ff;font-weight:700;font-size:14px}
-    .about{background:linear-gradient(120deg,#1b1728,#171821);border:1px solid #ffffff12;border-radius:22px;padding:30px}
-    footer{border-top:1px solid #ffffff14;padding:27px 0;color:#aaa8b4;font-size:13px}
-    @media(max-width:760px){.links{display:none}.grid{grid-template-columns:1fr}.hero{padding:70px 0}.hero:after{right:-180px}.wrap{width:calc(100% - 30px)}h1{letter-spacing:-2px}}
+    :root{--bg:#090909;--panel:#11141d;--card:#171923;--card2:#202431;--orange:#ff4500;--white:#f5f5f5;--muted:#a0a5b5;--line:rgba(255,255,255,.09);--mono:"DM Mono",monospace;--display:"Space Grotesk",sans-serif;--body:"Inter",sans-serif;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--body);line-height:1.65;overflow-x:hidden}body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 75% 5%,rgba(255,69,0,.09),transparent 32%),radial-gradient(ellipse at 10% 45%,rgba(61,79,130,.08),transparent 38%),linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:auto,auto,48px 48px,48px 48px;mask-image:linear-gradient(to bottom,black,transparent 85%)}a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(var(--max),calc(100% - 48px));margin:auto}.mono{font-family:var(--mono)}.muted{color:var(--muted)}.orange{color:var(--orange)}.eyebrow{font:12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--orange);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:25px;height:1px;background:var(--orange)}.section{padding:112px 0;border-top:1px solid var(--line)}.section-head{max-width:700px;margin-bottom:48px}.section-head h2{font:600 clamp(32px,5vw,54px)/1.08 var(--display);letter-spacing:-.045em;margin:16px 0}.section-head p{color:var(--muted);max-width:590px;margin:0}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 18px;border:1px solid var(--line);border-radius:7px;background:rgba(255,255,255,.035);font-size:13px;font-weight:600;transition:.25s;cursor:pointer}.btn:hover{border-color:rgba(255,69,0,.65);transform:translateY(-2px);background:rgba(255,69,0,.08)}.btn.primary{background:var(--orange);border-color:var(--orange);color:#fff}.btn.primary:hover{background:#e83f00;box-shadow:0 8px 30px #ff450033}.btn svg{width:15px;height:15px}
+    /* navigation */.nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(9,9,9,.78);backdrop-filter:blur(18px);border-bottom:1px solid transparent;transition:.25s}.nav.scrolled{border-color:var(--line)}.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font:700 17px var(--display);letter-spacing:-.04em}.brand-mark{width:34px;height:34px;border:1px solid #ff450088;border-radius:9px;display:grid;place-items:center;color:var(--orange);font:700 15px var(--mono);box-shadow:inset 0 0 18px #ff450015}.brand small{font:10px var(--mono);color:var(--muted);display:block;letter-spacing:.12em}.nav-links{display:flex;align-items:center;gap:27px}.nav-links a{font-size:12px;color:#c5c7d0;transition:.2s}.nav-links a:hover{color:var(--orange)}.nav-cta{font-size:12px;padding:9px 13px}.menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:7px;padding:8px}
+    /* hero */.hero{min-height:760px;display:flex;align-items:center;padding:140px 0 90px;position:relative;isolation:isolate}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:45px;align-items:center}.availability{display:inline-flex;align-items:center;gap:9px;padding:7px 11px;border:1px solid var(--line);border-radius:30px;color:#c6c8d0;font:11px var(--mono);margin-bottom:26px;background:#ffffff05}.pulse{width:7px;height:7px;background:#77d69a;border-radius:50%;box-shadow:0 0 0 5px #77d69a18;animation:pulse 2s infinite}@keyframes pulse{50%{box-shadow:0 0 0 9px #77d69a00}}.hero h1{font:700 clamp(48px,7vw,88px)/.99 var(--display);letter-spacing:-.07em;margin:0}.hero h1 .name{display:block}.hero h1 .alias{display:block;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.65);margin-top:8px}.cursor{display:inline-block;width:9px;height:.82em;background:var(--orange);margin-left:7px;animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}.hero-lead{font-size:17px;color:#d4d5dc;margin:27px 0 10px}.hero-copy{max-width:560px;color:var(--muted);font-size:14px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero-meta{display:flex;gap:24px;margin-top:50px;color:var(--muted);font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em}.hero-meta span{display:flex;align-items:center;gap:8px}.hero-meta i{width:5px;height:5px;background:var(--orange);border-radius:50%}
+    .visual{height:430px;position:relative;display:grid;place-items:center}.orbit{position:absolute;border:1px solid rgba(255,255,255,.09);border-radius:50%;transform:rotate(-24deg)}.orbit.one{width:330px;height:190px}.orbit.two{width:410px;height:250px;transform:rotate(38deg);border-color:#ff450033}.orbit:after{content:"";position:absolute;width:7px;height:7px;background:var(--orange);border-radius:50%;top:15%;left:18%;box-shadow:0 0 18px var(--orange)}.core-card{width:245px;height:285px;border:1px solid #ffffff20;border-radius:15px;background:linear-gradient(145deg,#202431dd,#101117ee);box-shadow:0 30px 100px #000b,0 0 60px #ff450010;position:relative;padding:20px;transform:rotate(5deg);animation:float 7s ease-in-out infinite}.core-card:before{content:"";position:absolute;inset:0;border-radius:15px;background:linear-gradient(130deg,#ffffff0b,transparent 45%);pointer-events:none}@keyframes float{50%{transform:translateY(-12px) rotate(2deg)}}.core-top{display:flex;justify-content:space-between;color:var(--muted);font:10px var(--mono)}.core-icon{height:150px;display:grid;place-items:center;font:700 76px var(--display);color:var(--orange);text-shadow:0 0 45px #ff450066}.core-bottom{border-top:1px solid var(--line);padding-top:13px;font:10px var(--mono);color:var(--muted)}.core-bottom strong{display:block;color:white;font:600 15px var(--display);margin-top:4px}.float-code{position:absolute;font:10px var(--mono);color:#ff865f99;letter-spacing:.08em}.fc1{top:45px;right:8px}.fc2{bottom:40px;left:0}.fc3{top:45%;right:-5px;color:#9ca6c477}
+    .scroll-note{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);font:10px var(--mono);letter-spacing:.14em;color:#777;display:flex;align-items:center;gap:12px}.scroll-note:before{content:"";height:30px;width:1px;background:linear-gradient(var(--orange),transparent)}
+    /* about */.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px}.about-stamp{min-height:310px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#171923,#0c0d12);display:flex;flex-direction:column;justify-content:space-between;padding:25px;position:relative;overflow:hidden}.about-stamp:after{content:"F";position:absolute;font:700 280px/.8 var(--display);color:#ff450010;right:-5px;bottom:-25px}.stamp-top,.stamp-bottom{font:10px var(--mono);color:var(--muted);position:relative;z-index:1}.stamp-symbol{font:700 70px var(--display);color:var(--orange);position:relative;z-index:1}.about-text h3{font:600 27px var(--display);letter-spacing:-.04em;margin:0 0 17px}.about-text p{color:var(--muted);font-size:14px}.traits{display:flex;gap:10px;flex-wrap:wrap;margin-top:27px}.trait{border:1px solid var(--line);border-radius:5px;padding:8px 11px;font:11px var(--mono);color:#ddd}
+    /* timeline */.timeline{position:relative;max-width:850px;margin:0 auto}.timeline:before{content:"";position:absolute;left:150px;top:10px;bottom:10px;width:1px;background:linear-gradient(var(--orange),#ffffff15 85%)}.time-item{display:grid;grid-template-columns:120px 30px 1fr;gap:20px;padding:0 0 35px;position:relative}.time-year{font:11px var(--mono);color:var(--orange);padding-top:4px;text-align:right}.time-dot{width:9px;height:9px;background:var(--orange);border-radius:50%;margin:7px auto 0;box-shadow:0 0 15px #ff450088;z-index:1}.time-content h3{font:600 18px var(--display);margin:0 0 5px}.time-content p{font-size:13px;color:var(--muted);margin:0;max-width:560px}
+    /* projects */.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{border:1px solid var(--line);border-radius:11px;background:linear-gradient(145deg,#171923,#101116);overflow:hidden;transition:.3s;min-height:365px}.project:hover{transform:translateY(-5px);border-color:#ff450055;box-shadow:0 20px 55px #0005}.project-art{height:175px;position:relative;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 50% 55%,#ff450022,transparent 50%),linear-gradient(135deg,#202431,#11141d)}.project-art:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.8%,#ffffff09 50%,transparent 50.2%),linear-gradient(transparent 49.8%,#ffffff09 50%,transparent 50.2%);background-size:35px 35px}.art-window{width:65%;height:110px;border:1px solid #ffffff30;border-radius:7px;background:#0a0b10dd;box-shadow:0 15px 35px #0008;position:relative;padding:12px;font:9px var(--mono);color:#aeb3c3}.art-window:before{content:"●  ●  ●";display:block;color:#ff7950;margin-bottom:12px;letter-spacing:4px}.art-window b{color:var(--orange);font-weight:400}.art-logo{font:700 43px var(--display);color:var(--orange);text-shadow:0 0 30px #ff450055;position:relative}.art-apps{display:flex;gap:13px;position:relative}.app-icon{width:43px;height:43px;border:1px solid #ffffff30;border-radius:11px;background:#171923;display:grid;place-items:center;color:var(--orange);font:17px var(--mono)}.project-body{padding:22px}.project-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.project-top h3{font:600 21px var(--display);margin:0}.status{font:9px var(--mono);letter-spacing:.08em;color:#ff9a75;border:1px solid #ff450044;border-radius:30px;padding:5px 8px;white-space:nowrap}.project-body p{font-size:12px;color:var(--muted);margin:12px 0 16px}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{font:9px var(--mono);color:#b8bdcb;background:#ffffff08;padding:5px 8px;border-radius:4px}.project-foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:13px;border-top:1px solid var(--line);font:10px var(--mono);color:var(--muted)}
+    /* labs */.lab-panel{border:1px solid var(--line);border-radius:12px;background:#101117;padding:25px}.lab-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;gap:20px}.lab-head strong{font:600 15px var(--display)}.lab-head span{font:10px var(--mono);color:var(--muted)}.lab-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.lab-cell{padding:18px 14px;border:1px solid var(--line);border-radius:8px;background:#ffffff03;min-height:130px}.lab-cell small{font:9px var(--mono);color:var(--orange)}.lab-cell h4{font:600 14px var(--display);margin:13px 0 5px}.lab-cell p{font-size:11px;color:var(--muted);margin:0}
+    /* skills */.skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.skill-group{border:1px solid var(--line);border-radius:9px;padding:22px;background:#ffffff03}.skill-group h3{font:600 15px var(--display);margin:0 0 16px}.skill-list{display:flex;flex-wrap:wrap;gap:8px}.skill{font:11px var(--mono);border:1px solid var(--line);padding:7px 10px;border-radius:5px;color:#d4d6de}.skill em{font-style:normal;color:var(--orange);margin-left:5px;font-size:9px}
+    /* collab */.collab{border:1px solid #ff450033;border-radius:13px;background:radial-gradient(ellipse at 50% 0%,#ff450014,transparent 60%),#111219;padding:35px}.collab-title{text-align:center;max-width:650px;margin:0 auto 30px}.collab-title h3{font:600 clamp(25px,4vw,39px)/1.1 var(--display);letter-spacing:-.04em;margin:13px 0}.collab-title p{color:var(--muted);font-size:13px}.duo{display:grid;grid-template-columns:1fr 70px 1fr;align-items:center;gap:20px;max-width:760px;margin:0 auto}.duo-card{border:1px solid var(--line);border-radius:9px;padding:22px;text-align:center;background:#ffffff04}.duo-card b{font:600 15px var(--display);display:block}.duo-card small{font:10px var(--mono);color:var(--muted)}.duo-symbol{width:58px;height:58px;border-radius:50%;border:1px solid #ff450066;display:grid;place-items:center;color:var(--orange);font:18px var(--mono);margin:auto}.collab-quote{max-width:650px;margin:30px auto 0;text-align:center;color:#d7d8df;font:italic 15px/1.7 var(--display)}
+    /* terminal */.terminal{border:1px solid #ffffff20;border-radius:10px;overflow:hidden;background:#08090d;box-shadow:0 20px 60px #0005}.term-bar{height:43px;background:#171923;display:flex;align-items:center;justify-content:space-between;padding:0 15px;border-bottom:1px solid var(--line)}.term-dots{display:flex;gap:6px}.term-dots i{width:8px;height:8px;border-radius:50%;background:#ff6058}.term-dots i:nth-child(2){background:#ffbd2e}.term-dots i:nth-child(3){background:#28c840}.term-label{font:10px var(--mono);color:var(--muted)}.term-body{padding:22px;min-height:250px;max-height:360px;overflow:auto;font:12px/1.8 var(--mono);color:#c3c8d4}.term-line{white-space:pre-wrap;overflow-wrap:anywhere}.term-prompt{color:var(--orange)}.term-input-row{display:flex;gap:9px;align-items:center}.term-input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:white;font:12px var(--mono);padding:5px 0}.term-help{font:10px var(--mono);color:#777;padding:0 22px 17px}
+    /* gallery */.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.gallery-tile{min-height:170px;border:1px solid var(--line);border-radius:8px;background:linear-gradient(145deg,#202431,#101117);display:flex;flex-direction:column;justify-content:space-between;padding:18px;cursor:pointer;transition:.25s;position:relative;overflow:hidden}.gallery-tile:hover{border-color:#ff450066;transform:translateY(-3px)}.gallery-tile:after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:#ff450012;filter:blur(20px);right:-60px;top:-50px}.gallery-tile span,.gallery-tile strong{position:relative;z-index:1}.gallery-tile span{font:9px var(--mono);color:var(--orange)}.gallery-tile strong{font:600 17px var(--display)}
+    /* contact/footer */.contact-box{display:flex;justify-content:space-between;align-items:center;gap:35px;border:1px solid var(--line);border-radius:12px;padding:35px;background:linear-gradient(110deg,#171923,#101117)}.contact-box h3{font:600 clamp(25px,4vw,39px)/1.1 var(--display);letter-spacing:-.04em;margin:12px 0}.contact-box p{color:var(--muted);font-size:13px;max-width:510px}.footer{padding:35px 0;border-top:1px solid var(--line)}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-name{font:600 13px var(--display)}.footer-name small{display:block;color:var(--muted);font:9px var(--mono);letter-spacing:.12em;margin-top:4px}.footer p{font:10px var(--mono);color:#777;margin:0;text-align:right}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}.lightbox{position:fixed;inset:0;z-index:40;background:#000c;display:none;place-items:center;padding:25px}.lightbox.open{display:grid}.lightbox-card{width:min(560px,100%);border:1px solid #ffffff30;background:#151720;border-radius:12px;padding:28px;position:relative}.lightbox-card h3{font:600 24px var(--display);margin:0 0 10px}.lightbox-card p{color:var(--muted);font-size:13px}.lightbox-close{position:absolute;right:15px;top:12px;border:0;background:none;color:white;font-size:25px;cursor:pointer}
+    @media(max-width:850px){.nav-links{gap:15px}.nav-links a{font-size:11px}.hero-grid{grid-template-columns:1fr .75fr;gap:15px}.visual{transform:scale(.85)}.about-grid{gap:35px}.lab-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:680px){.container{width:min(100% - 34px,var(--max))}.section{padding:78px 0}.nav-inner{height:66px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:65px;left:0;right:0;background:#101117;border-bottom:1px solid var(--line);padding:18px 24px 22px;flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:11px 0;font-size:13px;border-bottom:1px solid var(--line)}.nav-cta{margin-top:12px}.hero{min-height:auto;padding:125px 0 80px}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:clamp(47px,13vw,70px)}.hero-lead{font-size:15px}.visual{height:310px;transform:none;margin-top:10px}.orbit.one{width:260px;height:150px}.orbit.two{width:315px;height:190px}.core-card{transform:scale(.82) rotate(5deg)}.float-code.fc1{right:5%}.float-code.fc2{left:5%}.hero-meta{margin-top:34px;gap:13px;flex-wrap:wrap}.scroll-note{display:none}.about-grid{grid-template-columns:1fr;gap:25px}.about-stamp{min-height:230px}.stamp-symbol{font-size:55px}.timeline:before{left:8px}.time-item{grid-template-columns:18px 1fr;gap:15px;padding-bottom:27px}.time-year{grid-column:2;text-align:left;padding:0}.time-dot{grid-column:1;grid-row:1 / span 2;margin:4px auto}.time-content{grid-column:2}.project-grid,.skill-groups{grid-template-columns:1fr}.project{min-height:0}.lab-panel{padding:17px}.lab-head{align-items:flex-start;flex-direction:column;gap:5px}.lab-grid{grid-template-columns:1fr 1fr}.duo{grid-template-columns:1fr;gap:12px}.duo-symbol{width:43px;height:43px}.collab{padding:22px 16px}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-tile{min-height:145px;padding:14px}.contact-box{align-items:flex-start;flex-direction:column;padding:25px}.footer-inner{align-items:flex-start;flex-direction:column}.footer p{text-align:left}.term-body{padding:16px;font-size:11px}}
+    @media(max-width:380px){.gallery-grid,.lab-grid{grid-template-columns:1fr}.hero-actions .btn{width:100%}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body>
-<header>
-  <div class="wrap"><nav>
-    <a class="brand" href="#"><span class="logo">▶</span><span>TelaGuia<span> BR</span></span></a>
-    <div class="links"><a href="#inicio">Início</a><a href="#recursos">Recursos</a><a href="#plataformas">Plataformas</a><a href="#sobre">Sobre</a></div>
-  </nav></div>
+<header class="nav" id="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="#inicio" aria-label="Firecode, início"><span class="brand-mark">F</span><span>FIRECODE<small>THE DIGITAL JOURNEY</small></span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a><a href="#historia">Jornada</a><a href="#projetos">Projetos</a><a href="#labs">Labs</a><a href="#tecnologias">Tecnologias</a><a href="#terminal">Terminal</a>
+      <a class="btn nav-cta" href="#contato">Vamos conversar ↗</a>
+    </nav>
+  </div>
 </header>
 <main>
   <section class="hero" id="inicio">
-    <div class="wrap hero-inner">
-      <div class="eyebrow">Seu guia de entretenimento</div>
-      <h1>Descubra o que assistir.<br><span class="gradient">Do seu jeito.</span></h1>
-      <p class="lead">Encontre filmes e séries, explore recomendações e descubra em quais serviços oficiais cada título pode estar disponível no Brasil.</p>
-      <div class="actions"><a class="btn primary" href="#recursos">Conheça o TelaGuia <span aria-hidden="true">↗</span></a><a class="btn secondary" href="#sobre">Sobre o projeto</a></div>
-    </div>
-  </section>
-  <section id="recursos">
-    <div class="wrap">
-      <div class="eyebrow">Descoberta inteligente</div>
-      <h2 class="section-title">Tudo para escolher seu próximo título</h2>
-      <p class="muted">Uma experiência simples para pesquisar, comparar e encontrar opções de entretenimento.</p>
-      <div class="grid">
-        <article class="card"><div class="icon">⌕</div><h3>Busca de filmes e séries</h3><p>Pesquise títulos e explore informações como sinopse, gênero, ano de lançamento e avaliação.</p></article>
-        <article class="card"><div class="icon">✦</div><h3>Recomendações</h3><p>Descubra conteúdos relacionados aos seus filmes e séries favoritos.</p></article>
-        <article class="card"><div class="icon">▷</div><h3>Onde assistir</h3><p>Consulte informações de disponibilidade e siga para os serviços oficiais de streaming.</p></article>
+    <div class="container hero-grid">
+      <div>
+        <div class="availability"><i class="pulse"></i> SEMPRE EXPLORANDO NOVAS IDEIAS</div>
+        <div class="eyebrow">Desenvolvedor independente</div>
+        <h1><span class="name">HEITOR<br>CAETANO</span><span class="alias">AKA FIRECODE<span class="cursor"></span></span></h1>
+        <p class="hero-lead">Transformando curiosidade em <span class="orange">tecnologia.</span></p>
+        <p class="hero-copy">Crio, experimento, erro, aprendo e construo. Um espaço para compartilhar minha jornada pelo universo do código, dos sistemas e das ideias que ganham vida.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#sobre">Explorar minha história <span>↘</span></a>
+          <a class="btn" href="#projetos">Ver meus projetos <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span><i></i> Curiosidade</span><span><i></i> Criatividade</span><span><i></i> Persistência</span></div>
+      </div>
+      <div class="visual" aria-label="Ilustração abstrata da identidade Firecode">
+        <div class="orbit one"></div><div class="orbit two"></div>
+        <span class="float-code fc1">01000110 / 01001001</span><span class="float-code fc2">while (ideas) { build(); }</span><span class="float-code fc3">SYSTEM: CURIOUS</span>
+        <div class="core-card"><div class="core-top"><span>FIRECODE.LAB</span><span>● ONLINE</span></div><div class="core-icon">&lt;/&gt;</div><div class="core-bottom">IDENTITY / 001<strong>Building the future.</strong></div></div>
       </div>
     </div>
+    <div class="scroll-note">SCROLL TO EXPLORE</div>
   </section>
-  <section id="plataformas">
-    <div class="wrap">
-      <div class="eyebrow">Acesso oficial</div>
-      <h2 class="section-title">Plataformas de entretenimento</h2>
-      <p class="muted">O TelaGuia é um guia de descoberta. O conteúdo é assistido diretamente nos sites e aplicativos dos respectivos serviços.</p>
-      <div class="services">
-        <span class="service">Netflix</span><span class="service">Prime Video</span><span class="service">Disney+</span><span class="service">Max</span><span class="service">Globoplay</span><span class="service">Pluto TV</span><span class="service">YouTube</span>
-      </div>
+
+  <section class="section" id="sobre"><div class="container">
+    <div class="section-head reveal"><div class="eyebrow">01 / Sobre mim</div><h2>Por trás do código<br>existe uma <span class="orange">história.</span></h2></div>
+    <div class="about-grid">
+      <div class="about-stamp reveal"><div class="stamp-top">PERSONAL PROFILE / FIRECODE</div><div class="stamp-symbol">&lt;/&gt;</div><div class="stamp-bottom">INDEPENDENT DEVELOPER<br>EST. BY CURIOSITY</div></div>
+      <div class="about-text reveal"><h3>Prazer, eu sou Heitor.</h3><p>Sou Heitor Caetano da Silva, conhecido no universo digital como <strong>Firecode</strong>. Sou um desenvolvedor independente, curioso e apaixonado por tecnologia.</p><p>Minha jornada passa pela exploração do Linux, programação, desenvolvimento de interfaces, aplicativos, servidores Minecraft e criação de projetos próprios. Gosto de entender como as coisas funcionam, experimentar soluções e transformar ideias em código.</p><p>Estou em constante aprendizado. Cada projeto é uma oportunidade de descobrir algo novo — e cada desafio faz parte da construção de quem quero ser como desenvolvedor.</p><div class="traits"><span class="trait">01 / CURIOSIDADE</span><span class="trait">02 / CRIATIVIDADE</span><span class="trait">03 / PERSISTÊNCIA</span></div></div>
     </div>
-  </section>
-  <section id="sobre">
-    <div class="wrap">
-      <div class="about">
-        <div class="eyebrow">Sobre o TelaGuia BR</div>
-        <h2 class="section-title">Descoberta, não hospedagem.</h2>
-        <p class="muted">O TelaGuia BR é um projeto independente criado para facilitar a descoberta de filmes e séries. O site não hospeda, armazena nem transmite filmes ou episódios. As informações de catálogo e disponibilidade são utilizadas para orientar o público, e a reprodução acontece exclusivamente nas plataformas oficiais.</p>
-        <p class="muted">A disponibilidade dos títulos pode mudar conforme o país, o plano contratado e as condições de cada serviço.</p>
-      </div>
+  </div></section>
+
+  <section class="section" id="historia"><div class="container">
+    <div class="section-head reveal"><div class="eyebrow">02 / Minha jornada</div><h2>Uma evolução feita<br>de <span class="orange">descobertas.</span></h2><p>Não é uma corrida até um destino. É uma jornada em construção — e ainda há muito pela frente.</p></div>
+    <div class="timeline">
+      <article class="time-item reveal"><div class="time-year">THE BEGINNING</div><div class="time-dot"></div><div class="time-content"><h3>A descoberta</h3><p>O interesse por computadores, tecnologia e programação abre as portas para um universo de possibilidades.</p></div></article>
+      <article class="time-item reveal"><div class="time-year">EXPLORATION</div><div class="time-dot"></div><div class="time-content"><h3>A exploração</h3><p>Linux, distribuições, terminal e ferramentas de desenvolvimento. Aprender também significa experimentar.</p></div></article>
+      <article class="time-item reveal"><div class="time-year">LEARNING</div><div class="time-dot"></div><div class="time-content"><h3>A programação</h3><p>Python, desenvolvimento web, interfaces gráficas e automação começam a transformar ideias em experiências funcionais.</p></div></article>
+      <article class="time-item reveal"><div class="time-year">CREATION</div><div class="time-dot"></div><div class="time-content"><h3>A criação</h3><p>Nascem projetos próprios: soluções, ferramentas e experimentos que carregam a identidade Firecode.</p></div></article>
+      <article class="time-item reveal"><div class="time-year">EVOLUTION</div><div class="time-dot"></div><div class="time-content"><h3>A evolução</h3><p>FireOS, AppHub, FireDuo e novas ideias ampliam o espaço para aprender e construir.</p></div></article>
+      <article class="time-item reveal"><div class="time-year">NEXT CHAPTER</div><div class="time-dot"></div><div class="time-content"><h3>O futuro</h3><p>Continuar aprendendo, criando e explorando novas possibilidades. O próximo capítulo ainda está sendo escrito.</p></div></article>
     </div>
-  </section>
+  </div></section>
+
+  <section class="section" id="projetos"><div class="container">
+    <div class="section-head reveal"><div class="eyebrow">03 / Projetos em destaque</div><h2>Ideias que viraram<br><span class="orange">experimentos reais.</span></h2><p>Projetos autorais em diferentes estágios. O importante é construir, testar e evoluir.</p></div>
+    <div class="project-grid">
+      <article class="project reveal"><div class="project-art"><div class="art-window">fireos@genesis: <b>~$</b> system-info<br><br>OS: FireOS Genesis<br>Desktop: XFCE<br>Core: Linux</div></div><div class="project-body"><div class="project-top"><h3>FireOS — Genesis</h3><span class="status">EM DESENVOLVIMENTO</span></div><p>Uma iniciativa ambiciosa: explorar a criação de uma distribuição Linux com identidade visual própria, ferramentas e um centro de controle desenvolvido em Python.</p><div class="tags"><span class="tag">LINUX</span><span class="tag">PYTHON</span><span class="tag">XFCE</span><span class="tag">KERNEL</span></div><div class="project-foot"><span>01 / OPERATING SYSTEM</span><span>↗ CONCEITO</span></div></div></article>
+      <article class="project reveal"><div class="project-art"><div class="art-apps"><div class="app-icon">A</div><div class="app-icon">⌕</div><div class="app-icon">▦</div><div class="app-icon">↓</div></div></div><div class="project-body"><div class="project-top"><h3>AppHub</h3><span class="status">EM DESENVOLVIMENTO</span></div><p>Uma loja de aplicativos para Linux, com catálogo, categorias, pesquisa e gerenciamento de pacotes em uma interface gráfica.</p><div class="tags"><span class="tag">PYTHON</span><span class="tag">CUSTOMTKINTER</span><span class="tag">FLATPAK</span></div><div class="project-foot"><span>02 / DESKTOP APP</span><span>↗ CONCEITO</span></div></div></article>
+      <article class="project reveal"><div class="project-art"><div class="art-logo">F<span style="color:#fff">D</span></div></div><div class="project-body"><div class="project-top"><h3>FireDuo</h3><span class="status">EXPERIMENTAL</span></div><p>Experimento de conexão entre dispositivos Android, com proposta de compartilhar câmeras e explorar sobreposições em uma experiência conjunta.</p><div class="tags"><span class="tag">HTML</span><span class="tag">JAVASCRIPT</span><span class="tag">ANDROID</span><span class="tag">QR CODE</span></div><div class="project-foot"><span>03 / MOBILE EXPERIMENT</span><span>↗ CONCEITO</span></div></div></article>
+      <article class="project reveal"><div class="project-art"><div class="art-logo" style="font-size:35px;color:#70b5ff">MINE<span style="color:#fff">_</span></div></div><div class="project-body"><div class="project-top"><h3>Firecode Minecraft</h3><span class="status">EXPERIÊNCIA</span></div><p>Exploração de administração de servidores Minecraft, configuração em Linux, Crafty Controller, conectividade e organização de comunidades.</p><div class="tags"><span class="tag">MINECRAFT</span><span class="tag">LINUX</span><span class="tag">CRAFTY</span><span class="tag">SERVERS</span></div><div class="project-foot"><span>04 / SERVER ADMIN</span><span>↗ EXPERIÊNCIA</span></div></div></article>
+    </div>
+  </div></section>
+
+  <section class="section" id="labs"><div class="container">
+    <div class="section-head reveal"><div class="eyebrow">04 / Firecode Labs</div><h2>Um laboratório de<br><span class="orange">possibilidades.</span></h2><p>Um espaço para acompanhar ideias, protótipos e projetos em diferentes fases de evolução.</p></div>
+    <div class="lab-panel reveal"><div class="lab-head"><strong>FIRECODE / EXPERIMENT TRACKER</strong><span>● LIVE WORKSPACE — STATUS INFORMATIVO</span></div><div class="lab-grid">
+      <div class="lab-cell"><small>IN DEVELOPMENT</small><h4>FireOS Genesis</h4><p>Exploração de uma distro Linux própria.</p></div>
+      <div class="lab-cell"><small>IN DEVELOPMENT</small><h4>AppHub</h4><p>Catálogo e gerenciamento de apps Linux.</p></div>
+      <div class="lab-cell"><small>EXPERIMENTAL</small><h4>FireDuo</h4><p>Conexão e câmera entre dispositivos.</p></div>
+      <div class="lab-cell"><small>ONGOING</small><h4>New ideas</h4><p>Novas ferramentas e protótipos.</p></div>
+    </div></div>
+  </div></section>
+
+  <section class="section" id="tecnologias"><div class="container">
+    <div class="section-head reveal"><div class="eyebrow">05 / Tecnologias</div><h2>Ferramentas para<br><span class="orange">transformar ideias.</span></h2><p>Tecnologias que fazem parte da minha exploração e aprendizado. Não são níveis de domínio — são experiências em construção.</p></div>
+    <div class="skill-groups">
+      <div class="skill-group reveal"><h3>⌘ Programação</h3><div class="skill-list"><span class="skill">Python <em>EM PROJETOS</em></span><span class="skill">JavaScript <em>APRENDENDO</em></span><span class="skill">HTML <em>EM PROJETOS</em></span><span class="skill">CSS <em>EM PROJETOS</em></span><span class="skill">Bash <em>EXPLORANDO</em></span></div></div>
+      <div class="skill-group reveal"><h3>▤ Interfaces & desenvolvimento</h3><div class="skill-list"><span class="skill">Tkinter <em>UTILIZADO</em></span><span class="skill">CustomTkinter <em>EM PROJETOS</em></span><span class="skill">Flask <em>EXPLORANDO</em></span><span class="skill">Node.js <em>EXPLORANDO</em></span></div></div>
+      <div class="skill-group reveal"><h3>⌁ Sistemas & ferramentas</h3><div class="skill-list"><span class="skill">Linux <em>EXPLORANDO</em></span><span class="skill">Ubuntu <em>EXPLORANDO</em></span><span class="skill">Linux Mint <em>UTILIZADO</em></span><span class="skill">Git <em>APRENDENDO</em></span><span class="skill">GitHub <em>UTILIZADO</em></span><span class="skill">Flatpak <em>EXPLORANDO</em></span></div></div>
+      <div class="skill-group reveal"><h3>◈ Outras experiências</h3><div class="skill-list"><span class="skill">Pygame <em>EXPLORANDO</em></span><span class="skill">Godot <em>EXPLORANDO</em></span><span class="skill">Firebase <em>EXPLORANDO</em></span><span class="skill">Minecraft Servers <em>UTILIZADO</em></span></div></div>
+    </div>
+  </div></section>
+
+  <section class="section" id="jornada"><div class="container">
+    <div class="collab reveal"><div class="collab-title"><div class="eyebrow" style="justify-content:center">06 / Uma colaboração criativa</div><h3>Duas inteligências,<br>uma jornada de <span class="orange">criação.</span></h3><p>Ideias, perguntas, código, erros, aprendizado e evolução.</p></div>
+      <div class="duo"><div class="duo-card"><b>HEITOR — FIRECODE</b><small>A IDEIA, A CRIAÇÃO E AS DECISÕES</small></div><div class="duo-symbol">×</div><div class="duo-card"><b>CHATGPT</b><small>APOIO, EXPLORAÇÃO E COLABORAÇÃO</small></div></div>
+      <p class="collab-quote">“Cada pergunta abriu uma possibilidade. Cada erro trouxe um aprendizado. Cada projeto mostrou que uma ideia pode ir muito além do que imaginávamos.”</p>
+    </div>
+  </div></section>
+
+  <section class="section" id="terminal"><div class="container">
+    <div class="section-head reveal"><div class="eyebrow">07 / Acesso interativo</div><h2>Conheça o Firecode<br>pelo <span class="orange">terminal.</span></h2><p>Um terminal demonstrativo. Digite <code>help</code> para descobrir os comandos disponíveis.</p></div>
+    <div class="terminal reveal"><div class="term-bar"><div class="term-dots"><i></i><i></i><i></i></div><span class="term-label">firecode@portfolio: ~</span><span class="term-label">LOCAL SESSION</span></div><div class="term-body" id="termOutput" aria-live="polite"><div class="term-line">FIRECODE SHELL [versão web 1.0]</div><div class="term-line">Uma interface demonstrativa. Digite <span style="color:#ff8058">help</span> para começar.</div><br><div class="term-input-row"><span class="term-prompt">visitor@firecode:~$</span><input class="term-input" id="termInput" autocomplete="off" spellcheck="false" aria-label="Comando do terminal"></div></div><div class="term-help">DICA: use ↑ e ↓ para navegar pelo histórico · nenhum comando do sistema é executado.</div></div>
+  </div></section>
+
+  <section class="section" id="galeria"><div class="container">
+    <div class="section-head reveal"><div class="eyebrow">08 / Galeria conceitual</div><h2>Um olhar dentro<br>do <span class="orange">processo.</span></h2><p>Representações conceituais dos projetos. Estas artes são ilustrações da identidade visual, não screenshots de produtos finalizados.</p></div>
+    <div class="gallery-grid">
+      <button class="gallery-tile reveal" data-title="FireOS — Genesis" data-desc="Ilustração conceitual de uma interface para o projeto de distribuição Linux FireOS."><span>CONCEPT ART / 001</span><strong>FireOS Genesis ↗</strong></button>
+      <button class="gallery-tile reveal" data-title="AppHub" data-desc="Ilustração conceitual de uma loja de aplicativos para Linux."><span>CONCEPT ART / 002</span><strong>AppHub ↗</strong></button>
+      <button class="gallery-tile reveal" data-title="FireDuo" data-desc="Ilustração conceitual do experimento de conexão entre dispositivos Android."><span>CONCEPT ART / 003</span><strong>FireDuo ↗</strong></button>
+      <button class="gallery-tile reveal" data-title="Minecraft Servers" data-desc="Representação visual da exploração de administração de servidores Minecraft."><span>CONCEPT ART / 004</span><strong>Minecraft ↗</strong></button>
+      <button class="gallery-tile reveal" data-title="Firecode Labs" data-desc="O laboratório reúne ideias, protótipos e experimentos em diferentes estágios."><span>CONCEPT ART / 005</span><strong>Labs ↗</strong></button>
+      <button class="gallery-tile reveal" data-title="The next chapter" data-desc="O próximo projeto ainda pode ser uma ideia. O processo continua."><span>CONCEPT ART / 006</span><strong>Next chapter ↗</strong></button>
+    </div>
+  </div></section>
+
+  <section class="section" id="contato"><div class="container">
+    <div class="contact-box reveal"><div><div class="eyebrow">09 / Contato</div><h3>Toda grande ideia<br>começa com uma <span class="orange">conversa.</span></h3><p>Quer conhecer meus projetos e acompanhar minha evolução? Visite meu portfólio e encontre meus trabalhos no universo Firecode.</p></div></div>
+  </div></section>
 </main>
-<footer><div class="wrap" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><span>© 2026 TelaGuia BR · Projeto independente.</span><span>Descubra · Assista · Aproveite</span></div></footer>
+<footer class="footer"><div class="container footer-inner"><div class="footer-name">HEITOR CAETANO DA SILVA · FIRECODE<small>BUILDING THE FUTURE, ONE LINE AT A TIME.</small></div><p>“Grandes projetos começam com pequenas ideias.<br>O importante é nunca parar de construir.”<br><br>© <span id="year"></span> FIRECODE · FEITO COM CURIOSIDADE.</p></div></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle"><div class="lightbox-card"><button class="lightbox-close" id="lightboxClose" aria-label="Fechar">×</button><div class="eyebrow">FIRECODE / GALLERY</div><h3 id="lightboxTitle"></h3><p id="lightboxDesc"></p></div></div>
+<script>
+  const $ = (s, root=document) => root.querySelector(s);
+  const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+  $('#year').textContent = new Date().getFullYear();
+
+  // Navegação adaptável
+  const menuBtn = $('#menuBtn'), navLinks = $('#navLinks');
+  menuBtn.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.textContent = open ? '×' : '☰';
+  });
+  $$('#navLinks a').forEach(link => link.addEventListener('click', () => {
+    navLinks.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); menuBtn.textContent='☰';
+  }));
+  window.addEventListener('scroll', () => $('#navbar').classList.toggle('scrolled', window.scrollY > 20), {passive:true});
+
+  // Animação de entrada respeitando a preferência do sistema
+  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+    if(entry.isIntersecting){ entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+  }), {threshold:.12});
+  $$('.reveal').forEach(el => observer.observe(el));
+
+  // Galeria conceitual com lightbox acessível
+  const lightbox = $('#lightbox');
+  $$('.gallery-tile').forEach(tile => tile.addEventListener('click', () => {
+    $('#lightboxTitle').textContent = tile.dataset.title;
+    $('#lightboxDesc').textContent = tile.dataset.desc;
+    lightbox.classList.add('open'); $('#lightboxClose').focus();
+  }));
+  function closeLightbox(){ lightbox.classList.remove('open'); }
+  $('#lightboxClose').addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', e => { if(e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') closeLightbox(); });
+
+  // Terminal seguro: apenas interpreta comandos locais conhecidos
+  const input = $('#termInput'), output = $('#termOutput');
+  const history = []; let historyIndex = 0;
+  const commands = {
+    help: 'Comandos disponíveis:\\n  about     — conhecer o Firecode\\n  projects  — listar projetos\\n  skills    — tecnologias exploradas\\n  fireos    — sobre o FireOS\\n  apphub    — sobre o AppHub\\n  contact   — abrir o portfólio\\n  clear     — limpar o terminal',
+    about: 'Heitor Caetano da Silva, também conhecido como Firecode.\\nDesenvolvedor independente, curioso e em constante aprendizado.',
+    projects: 'PROJETOS:\\n  FireOS Genesis  [IN DEVELOPMENT]\\n  AppHub          [IN DEVELOPMENT]\\n  FireDuo         [EXPERIMENTAL]\\n  Firecode Minecraft [EXPERIENCE]',
+    skills: 'Explorando e utilizando: Python, JavaScript, HTML, CSS, Bash,\\nTkinter, CustomTkinter, Flask, Node.js, Linux, Git, Pygame e Godot.',
+    fireos: 'FireOS Genesis: projeto de uma distribuição Linux com base planejada Ubuntu LTS, XFCE, identidade própria e ferramentas em Python.',
+    apphub: 'AppHub: projeto de loja de aplicativos para Linux com catálogo, categorias, pesquisa e integração com Flatpak.',
+    contact: 'Portfólio: https://firecode009.github.io/portifolio/'
+  };
+  function addLine(text, className=''){
+    const line=document.createElement('div'); line.className='term-line '+className; line.textContent=text; output.insertBefore(line, $('.term-input-row')); output.scrollTop=output.scrollHeight;
+  }
+  function runCommand(raw){
+    const cmd=raw.trim().toLowerCase();
+    addLine('visitor@firecode:~$ '+raw,'term-prompt');
+    if(!cmd){return;}
+    if(cmd==='clear'){ $$('.term-line',output).forEach(el=>el.remove()); return; }
+    if(commands[cmd]) addLine(commands[cmd]);
+    else addLine('Comando não encontrado: '+cmd+'. Digite "help" para ver os comandos.');
+    addLine('');
+  }
+  input.addEventListener('keydown', e => {
+    if(e.key==='Enter'){ const value=input.value; if(value.trim()){history.push(value);historyIndex=history.length;} runCommand(value);input.value=''; }
+    if(e.key==='ArrowUp'){e.preventDefault();if(historyIndex>0){historyIndex--;input.value=history[historyIndex]||'';}}
+    if(e.key==='ArrowDown'){e.preventDefault();if(historyIndex<history.length-1){historyIndex++;input.value=history[historyIndex]||'';}else{historyIndex=history.length;input.value='';}}
+  });
+</script>
 </body>
 </html>
