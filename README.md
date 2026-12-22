@@ -65,7 +65,7 @@ O CSS e o JavaScript ficam dentro do próprio `index.html`, mantendo a proposta 
 2. Entre na pasta:
 
    ```bash
-   cd SEU-REPOSITORIO
+   cd portifolio
    ```
 
 3. Abra `index.html` no navegador.
