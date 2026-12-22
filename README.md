@@ -59,7 +59,7 @@ O CSS e o JavaScript ficam dentro do próprio `index.html`, mantendo a proposta 
 1. Faça o clone do repositório:
 
    ```bash
-   git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+   git clone https://github.com/firecode009/portifolio.git
    ```
 
 2. Entre na pasta:
